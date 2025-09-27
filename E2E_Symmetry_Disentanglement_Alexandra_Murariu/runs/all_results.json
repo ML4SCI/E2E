@@ -1,0 +1,162 @@
+{
+  "SO2Toy": {
+    "full": {
+      "train_cfg": {
+        "epochs": 40,
+        "lr": 0.001,
+        "lr_aug": 0.0005,
+        "lambda_eq": 1.0,
+        "lambda_inv": 1.0,
+        "lambda_mass": 1.0,
+        "lambda_rec": 0.05,
+        "lambda_mask_l1": 0.001,
+        "lambda_mask_entropy": 0.001,
+        "lambda_clf": 1.0,
+        "lambda_clf_consistency": 0.2,
+        "labeled_frac": 0.05,
+        "seed": 0
+      },
+      "eval": {
+        "acc": 0.9962858606557377,
+        "auc": 0.9999935310207465,
+        "eq_err": 17.02528190612793,
+        "inv_err": 0.008467410691082478,
+        "eq_err_med": 9.0262451171875,
+        "inv_err_med": 0.003374873660504818,
+        "psi_rmse": 0.029940929263830185
+      }
+    },
+    "no_sym": {
+      "train_cfg": {
+        "epochs": 40,
+        "lr": 0.001,
+        "lr_aug": 0.0005,
+        "lambda_eq": 0.0,
+        "lambda_inv": 0.0,
+        "lambda_mass": 1.0,
+        "lambda_rec": 0.05,
+        "lambda_mask_l1": 0.001,
+        "lambda_mask_entropy": 0.001,
+        "lambda_clf": 1.0,
+        "lambda_clf_consistency": 0.2,
+        "labeled_frac": 0.05,
+        "seed": 0
+      },
+      "eval": {
+        "acc": 0.9992635758196722,
+        "auc": 0.9999982725641992,
+        "eq_err": 41.4052619934082,
+        "inv_err": 0.03727751970291138,
+        "eq_err_med": 21.122760772705078,
+        "inv_err_med": 0.012800689786672592,
+        "psi_rmse": 0.026331692934036255
+      }
+    },
+    "no_oracle": {
+      "train_cfg": {
+        "epochs": 40,
+        "lr": 0.001,
+        "lr_aug": 0.0005,
+        "lambda_eq": 1.0,
+        "lambda_inv": 1.0,
+        "lambda_mass": 0.0,
+        "lambda_rec": 0.05,
+        "lambda_mask_l1": 0.001,
+        "lambda_mask_entropy": 0.001,
+        "lambda_clf": 1.0,
+        "lambda_clf_consistency": 0.2,
+        "labeled_frac": 0.05,
+        "seed": 0
+      },
+      "eval": {
+        "acc": 0.9978387551229508,
+        "auc": 0.9999991234676093,
+        "eq_err": 0.17180341482162476,
+        "inv_err": 28.485036849975586,
+        "eq_err_med": 0.1060238778591156,
+        "inv_err_med": 8.684026718139648,
+        "psi_rmse": 2.940213918685913
+      }
+    }
+  },
+  "HEP4Vec": {
+    "full": {
+      "train_cfg": {
+        "epochs": 40,
+        "lr": 0.001,
+        "lr_aug": 0.0005,
+        "lambda_eq": 1.0,
+        "lambda_inv": 1.0,
+        "lambda_mass": 1.0,
+        "lambda_rec": 0.05,
+        "lambda_mask_l1": 0.001,
+        "lambda_mask_entropy": 0.001,
+        "lambda_clf": 1.0,
+        "lambda_clf_consistency": 0.2,
+        "labeled_frac": 0.05,
+        "seed": 0
+      },
+      "eval": {
+        "acc": 0.9989113729508197,
+        "auc": 0.999996453895358,
+        "eq_err": 0.11111491173505783,
+        "inv_err": 1.5712981224060059,
+        "eq_err_med": 0.04216683283448219,
+        "inv_err_med": 0.8332465887069702,
+        "psi_rmse": 0.0751543641090393
+      }
+    },
+    "no_sym": {
+      "train_cfg": {
+        "epochs": 40,
+        "lr": 0.001,
+        "lr_aug": 0.0005,
+        "lambda_eq": 0.0,
+        "lambda_inv": 0.0,
+        "lambda_mass": 1.0,
+        "lambda_rec": 0.05,
+        "lambda_mask_l1": 0.001,
+        "lambda_mask_entropy": 0.001,
+        "lambda_clf": 1.0,
+        "lambda_clf_consistency": 0.2,
+        "labeled_frac": 0.05,
+        "seed": 0
+      },
+      "eval": {
+        "acc": 0.9974865522540983,
+        "auc": 0.9999911454489855,
+        "eq_err": 3.7665042877197266,
+        "inv_err": 1.189147710800171,
+        "eq_err_med": 1.1198959350585938,
+        "inv_err_med": 0.6224625110626221,
+        "psi_rmse": 0.06395970284938812
+      }
+    },
+    "no_oracle": {
+      "train_cfg": {
+        "epochs": 40,
+        "lr": 0.001,
+        "lr_aug": 0.0005,
+        "lambda_eq": 1.0,
+        "lambda_inv": 1.0,
+        "lambda_mass": 0.0,
+        "lambda_rec": 0.05,
+        "lambda_mask_l1": 0.001,
+        "lambda_mask_entropy": 0.001,
+        "lambda_clf": 1.0,
+        "lambda_clf_consistency": 0.2,
+        "labeled_frac": 0.05,
+        "seed": 0
+      },
+      "eval": {
+        "acc": 0.998046875,
+        "auc": 0.9999949663404414,
+        "eq_err": 0.05641048401594162,
+        "inv_err": 0.06363439559936523,
+        "eq_err_med": 0.02257591485977173,
+        "inv_err_med": 0.018388379365205765,
+        "psi_rmse": 1.8462245464324951
+      }
+    }
+  }
+}
