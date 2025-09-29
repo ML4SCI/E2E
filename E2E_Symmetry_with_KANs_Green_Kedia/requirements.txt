@@ -1,0 +1,7 @@
+numpy
+torch
+matplotlib
+tqdm
+scipy
+seaborn
+pykan==0.2.8
